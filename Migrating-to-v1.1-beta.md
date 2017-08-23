@@ -43,3 +43,9 @@ Enter the RSmapd password you set up (stored in `docker-compose.yml`) to enter t
 # Final Test
 
 Visit https://www.mail-tester.com and test your setup.
+
+# Save your settings
+
+Run the `save` target:
+
+    make save
