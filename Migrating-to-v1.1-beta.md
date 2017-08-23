@@ -6,7 +6,7 @@ Reference: https://github.com/hardware/mailserver/wiki/Migrating-from-1.0-stable
 
     git checkout master
     git pull
-    make
+    make redo
 
 This will update the `certbot` script with some needed fixes.
 
