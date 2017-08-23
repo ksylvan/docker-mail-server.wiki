@@ -19,7 +19,7 @@ Add another CNAME for the server, to add the name `spam.domain.tld`
     ssh deploy@mail.domain.tld
     DOMAINS=$(certbot certificates 2>/dev/null|grep Domains|awk '{print $2}')
     docker-compose stop nginx
-    sudo certbot certonly --expand --standalone --agree-tos --rsa-key-size 4096 \
+    sudo /usr/local/bin/certbot certonly --expand --standalone --agree-tos --rsa-key-size 4096 \
       -m postmaster@domain.tld \
       -d "$DOMAINS","spam.domain.tld"
     docker-compose start nginx
