@@ -38,3 +38,9 @@ With that in place (and made executable via `chmod +x ./phpmyadmin`, I run the s
 Now, on my local machine, I can visit `localhost:8080`
 
 User name is `root` with the password being what you have as `MYSQL_ROOT_PASSWORD` in your `docker-compose.yml` (or, you can use `postfix` as the user and your `MYSQL_PASSWORD` for the password).
+
+When you are done, do:
+
+```
+./phpmyadmin stop
+```
